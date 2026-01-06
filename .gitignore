@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables (IMPORTANT: contains API keys)
+.env
+
+# Log files
+*.log
+
+# Temporary project files
+projects-temp/
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database files (if any sensitive data)
+*.sqlite
+*.db
